@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T21:38:35",
+  "updated_utc": "2026-12-04T11:07:52",
   "tickers_fetched": [
     "ERIC-B.ST",
     "VOLV-B.ST",
@@ -63,8 +63,8 @@
     "MCD"
   ],
   "tickers_failed": [],
-  "usd_sek": 10.351149559020996,
+  "usd_sek": 10.411709785461426,
   "date_from": "2025-10-27",
-  "date_to": "2026-12-02",
-  "trading_days": 284
+  "date_to": "2026-12-03",
+  "trading_days": 285
 }
