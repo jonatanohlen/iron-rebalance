@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T07:46:50",
+  "updated_utc": "2026-12-09T06:53:35",
   "tickers_fetched": [
     "ERIC-B.ST",
     "VOLV-B.ST",
@@ -47,6 +47,7 @@
     "BAC",
     "XOM",
     "CVX",
+    "LLY",
     "ABBV",
     "AVGO",
     "COST",
@@ -61,11 +62,9 @@
     "WMT",
     "MCD"
   ],
-  "tickers_failed": [
-    "LLY"
-  ],
-  "usd_sek": 10.320850372314453,
-  "date_from": "2025-10-31",
-  "date_to": "2026-12-07",
+  "tickers_failed": [],
+  "usd_sek": 10.361029624938965,
+  "date_from": "2025-11-03",
+  "date_to": "2026-12-08",
   "trading_days": 283
 }
