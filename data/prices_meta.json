@@ -1,10 +1,9 @@
 {
-  "updated_utc": "2026-12-09T06:53:35",
+  "updated_utc": "2026-12-10T10:33:32",
   "tickers_fetched": [
     "ERIC-B.ST",
     "VOLV-B.ST",
     "ATCO-B.ST",
-    "SAND.ST",
     "SKF-B.ST",
     "SWED-A.ST",
     "SSAB-B.ST",
@@ -62,9 +61,11 @@
     "WMT",
     "MCD"
   ],
-  "tickers_failed": [],
-  "usd_sek": 10.361029624938965,
+  "tickers_failed": [
+    "SAND.ST"
+  ],
+  "usd_sek": 10.370030403137207,
   "date_from": "2025-11-03",
-  "date_to": "2026-12-08",
-  "trading_days": 283
+  "date_to": "2026-12-09",
+  "trading_days": 284
 }
