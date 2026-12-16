@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T16:05:59",
+  "updated_utc": "2026-12-16T09:54:42",
   "tickers_fetched": [
     "ERIC-B.ST",
     "VOLV-B.ST",
@@ -10,6 +10,7 @@
     "SSAB-B.ST",
     "NIBE-B.ST",
     "ALFA.ST",
+    "HEXA-B.ST",
     "INDU-C.ST",
     "ESSITY-B.ST",
     "TELIA.ST",
@@ -61,11 +62,9 @@
     "WMT",
     "MCD"
   ],
-  "tickers_failed": [
-    "HEXA-B.ST"
-  ],
-  "usd_sek": 10.538350105285645,
-  "date_from": "2025-11-07",
-  "date_to": "2026-12-14",
+  "tickers_failed": [],
+  "usd_sek": 10.613539695739746,
+  "date_from": "2025-11-10",
+  "date_to": "2026-12-15",
   "trading_days": 283
 }
