@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T02:49:47",
+  "updated_utc": "2026-12-25T02:40:30",
   "tickers_fetched": [
     "ERIC-B.ST",
     "VOLV-B.ST",
@@ -32,6 +32,7 @@
     "HUSQ-B.ST",
     "ABB.ST",
     "AAPL",
+    "MSFT",
     "GOOGL",
     "AMZN",
     "META",
@@ -61,11 +62,9 @@
     "WMT",
     "MCD"
   ],
-  "tickers_failed": [
-    "MSFT"
-  ],
-  "usd_sek": 10.49312973022461,
+  "tickers_failed": [],
+  "usd_sek": 10.493599891662598,
   "date_from": "2025-11-17",
-  "date_to": "2026-12-23",
-  "trading_days": 284
+  "date_to": "2026-12-24",
+  "trading_days": 285
 }
